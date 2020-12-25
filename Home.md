@@ -14,10 +14,10 @@ In this version the parser has been rewritten from the ground up using more mode
 
 Read this if you're using a custom attributed string or span generator, or if you're subclassing the default generator. Also read this when using a more low-level approach by using the parser directly. Before version 0.7.0 there were tag types like _normal_ (for text blocks) and _paragraph_ (for lines in between). Normal has been removed and paragraph has been given a better meaning. In short, these are the type changes:
 
-* Normal: paragraph
-* Paragraph: section spacer
-* Ordered list: ordered list item
-* Unordered list: unordered list item
+* **Normal** becomes **paragraph**
+* **Paragraph** becomes **section spacer**
+* **Ordered list** becomes **ordered list item**
+* **Unordered list** becomes **unordered list item**
 
 In addition to that, there are new tag types such as _list_ (to capture entire list blocks) as well as _line_ for individual lines. The paragraph, header and list types also have a convenience method to recognize them as section tags.
 
